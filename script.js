@@ -812,8 +812,8 @@ interestButtons.forEach((button) => {
             heroEyebrow: "LEER SPAANS",
            /* heroTitleFirst: "Vind de cursus",
             heroTitleSecond: "die bij je past",*/
-            heroTitleFirst: "Spaanse lessen in",
-            heroTitleSecond: "Zutphen - nu in november",
+            heroTitleFirst: "Spaanse lessen",
+            heroTitleSecond: "Kerstaanbieding - nu in december",
             heroDescription: "Spaanse lessen afgestemd op jouw niveau, doelen en manier van leren.",
             heroButton: "Gratis proefles",
                        // Presentación profesora
@@ -960,6 +960,7 @@ interestButtons.forEach((button) => {
             formEmailPlaceholder: "jouw@email.com",
             formCourse: "Welke cursus interesseert je?",
             formSelectOption: "Kies een optie",
+            formCourseNavidad: "Kerstaanbieding",
             formCourseA1: "A1 - Beginners",
             formCourseA2: "A2",
             formCourseB1: "B1 - Gemiddeld niveau",
@@ -1001,8 +1002,8 @@ interestButtons.forEach((button) => {
             heroEyebrow: "APRENDE ESPAÑOL",
            /* heroTitleFirst: "Encuentra el curso",
             heroTitleSecond: "perfecto para ti",*/
-            heroTitleFirst: "Clases de español en",
-            heroTitleSecond: "Zutphen - ahora en noviembre",
+            heroTitleFirst: "Clases de español",
+            heroTitleSecond: "Oferta de Navidad - ahora en diciembre",
             heroDescription: "Cursos de español adaptados a tu nivel, tus objetivos y tu forma de aprender.",
             heroButton: "Clase de prueba gratis",
                        // Presentación profesora
@@ -1150,6 +1151,7 @@ interestButtons.forEach((button) => {
             formEmailPlaceholder: "tu@email.com",
             formCourse: "Curso que te interesa",
             formSelectOption: "Selecciona una opción",
+              formCourseNavidad: "Oferta Navidad",
             formCourseA1: "A1 - Principiantes",
             formCourseA2: "A2",
             formCourseB1: "B1 - Nivel intermedio",
