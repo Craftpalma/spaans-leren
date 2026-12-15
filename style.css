@@ -3,6 +3,7 @@
 ========================================= */
 
 :root {
+    --bg-crema: #FAF6EE;
     --primary: #176b87;
     --primary-dark: #0f5067;
     --secondary: #e7b65c;
@@ -2690,4 +2691,48 @@ header.header {
     position: static;
     top: auto;
     box-shadow: none;
+}
+/* =========================================
+   FONDO CREMA GENERAL
+========================================= */
+html,
+body {
+    background-color: var(--bg-crema, #FAF6EE) !important;
+}
+
+/* Cabecera fija */
+.sticky-header-wrapper {
+    background-color: var(--bg-crema, #FAF6EE) !important;
+}
+
+/* Header, secciones y contenedores con fondo blanco */
+.header,
+.hero,
+.about-teacher,
+.courses-section,
+.trial-section,
+.pricing-section,
+.contact-section,
+.footer,
+.calendar-card,
+.course-card,
+.price-card,
+.trial-box,
+.contact-form,
+.modal-content,
+.chatbot-window,
+.chatbot-messages,
+.chatbot-input input,
+.course-button,
+.price-card .button,
+input,
+textarea,
+select {
+    background-color: var(--bg-crema, #FAF6EE) !important;
+}
+
+/* Quitar sombras blancas o fondos semitransparentes si los hubiera */
+.hero,
+.trial-box {
+    background-image: none !important;
 }
