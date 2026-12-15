@@ -2606,21 +2606,28 @@ header.header {
     to { opacity: 1; transform: scale(1); }
 }
 /* =========================================
-   BARRA SUPERIOR DE CONTACTO
+   BARRA SUPERIOR DE CONTACTO (versión móvil OK)
 ========================================= */
 .top-bar {
     background-color: #176b87; /* Azul corporativo */
     color: #ffffff;
     font-size: 0.85rem;
     padding: 8px 0;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .top-bar-content {
     display: flex;
-    justify-content: flex-start; /* Como en la captura, a la izquierda */
+    justify-content: flex-start;
     align-items: center;
-    gap: 25px;
+    gap: 20px;
     flex-wrap: wrap;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
 }
 
 .top-bar-link {
@@ -2629,11 +2636,15 @@ header.header {
     display: inline-flex;
     align-items: center;
     gap: 6px;
+    line-height: 1.2;
+    min-width: 0;
+    max-width: 100%;
+    white-space: nowrap;
     transition: opacity 0.2s ease;
 }
 
 .top-bar-link:hover {
-    opacity: 0.8;
+    opacity: 0.85;
     text-decoration: underline;
 }
 
@@ -2644,17 +2655,26 @@ header.header {
     flex-shrink: 0;
 }
 
-/* En móvil: centrado y un poco más compacto */
+/* En móvil: uno debajo del otro, sin deformarse */
 @media (max-width: 600px) {
     .top-bar {
         font-size: 0.78rem;
         padding: 6px 0;
     }
+
     .top-bar-content {
-        justify-content: center;
-        gap: 15px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3px;
+        padding: 0 14px;
+    }
+
+    .top-bar-link {
+        white-space: normal;
+        overflow-wrap: anywhere;
     }
 }
+
 /* =========================================
    CABECERA FIJA (barra + navegación)
 ========================================= */
@@ -2662,13 +2682,12 @@ header.header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: #ffffff; /* evita ver contenido detrás si el header es transparente */
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); /* sombra sutil al hacer scroll */
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
-/* Si tu .header tenía su propio position: sticky o fixed, lo neutralizamos dentro del wrapper */
 .sticky-header-wrapper .header {
     position: static;
     top: auto;
-    box-shadow: none; /* la sombra la lleva el wrapper */
+    box-shadow: none;
 }
