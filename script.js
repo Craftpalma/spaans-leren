@@ -1446,7 +1446,7 @@ window.addEventListener("load", function() {
                 // Seleccionamos la opción "Oferta Zutphen"
                 if (courseSelect) {
                     for (let i = 0; i < courseSelect.options.length; i++) {
-                        if (courseSelect.options[i].value === "Oferta Zutphen") {
+                        if (courseSelect.options[i].value === "Oferta Navidad") {
                             courseSelect.selectedIndex = i;
                             break;
                         }
@@ -1455,7 +1455,7 @@ window.addEventListener("load", function() {
                 
                 // Rellenamos el mensaje automáticamente
                 if (messageField) {
-                    messageField.value = "Estoy interesado/a en la oferta de clases presenciales en Zutphen.";
+                    messageField.value = "Estoy interesado/a en la oferta de Navidad.";
                 }
             }, 100); 
         });
