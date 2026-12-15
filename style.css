@@ -2655,3 +2655,20 @@ header.header {
         gap: 15px;
     }
 }
+/* =========================================
+   CABECERA FIJA (barra + navegación)
+========================================= */
+.sticky-header-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffffff; /* evita ver contenido detrás si el header es transparente */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); /* sombra sutil al hacer scroll */
+}
+
+/* Si tu .header tenía su propio position: sticky o fixed, lo neutralizamos dentro del wrapper */
+.sticky-header-wrapper .header {
+    position: static;
+    top: auto;
+    box-shadow: none; /* la sombra la lleva el wrapper */
+}
