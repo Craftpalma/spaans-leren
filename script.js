@@ -837,7 +837,7 @@ interestButtons.forEach((button) => {
             aboutP9: "Voor goede resultaten raad ik aan om naast de lestijd minstens twee uur per week te besteden aan het studeren en oefenen van Spaans.",
             aboutTitle5: "Begin met een gratis proefles",
             aboutP10: "Wil je Spaans leren, je conversatie verbeteren of vertrouwen krijgen in het spreken?",
-            aboutP11: "Voordat we beginnen, kunnen we een gratis proefles van 30 minuten afspreken. Tijdens deze sessie bespreken we je doelen, beoordelen we je Spaanse niveau en leg ik uit hoe we je leerproces kunnen organiseren en welk materiaal we gebruiken.",
+            aboutP11: "Voordat we beginnen, kunnen we een gratis proefles van 50 minuten afspreken. Tijdens deze sessie bespreken we je doelen, beoordelen we je Spaanse niveau en leg ik uit hoe we je leerproces kunnen organiseren en welk materiaal we gebruiken.",
             aboutButton: "Boek je gratis proefles!",
            
             coursesEyebrow: "ONZE CURSUSSEN",
@@ -1027,7 +1027,7 @@ interestButtons.forEach((button) => {
             aboutP9: "Para obtener buenos resultados, recomiendo dedicar al menos dos horas semanales al estudio y la práctica del español, además del tiempo de clase.",
             aboutTitle5: "Empieza con una clase de prueba gratuita",
             aboutP10: "¿Quieres aprender español, mejorar tu conversación o ganar confianza al hablar?",
-            aboutP11: "Antes de comenzar las clases, podemos concertar una clase de prueba gratuita de 30 minutos. Durante esta sesión hablaremos sobre tus objetivos, valoraremos tu nivel de español y te explicaré cómo podemos organizar tu aprendizaje y qué materiales utilizaremos.",
+            aboutP11: "Antes de comenzar las clases, podemos concertar una clase de prueba gratuita de 50 minutos. Durante esta sesión hablaremos sobre tus objetivos, valoraremos tu nivel de español y te explicaré cómo podemos organizar tu aprendizaje y qué materiales utilizaremos.",
             aboutButton: "¡Reserva tu clase de prueba gratuita!",
            
             coursesEyebrow: "NUESTROS CURSOS",
