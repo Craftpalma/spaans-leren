@@ -933,7 +933,7 @@ interestButtons.forEach((button) => {
          
             trialEyebrow: "WEET JE NIET WELK NIVEAU JE HEBT?",
             trialTitle: "Begin met een proefles",
-            trialDescription: "Een eerste gratis sessie van 30 minuten om je niveau te bepalen en je doelen vast te stellen.",
+            trialDescription: "Een eerste gratis sessie van 50 minuten om je niveau te bepalen en je doelen vast te stellen.",
             trialButton: "Gratis proefles boeken",
 
             contactEyebrow: "CONTACT",
@@ -945,7 +945,7 @@ interestButtons.forEach((button) => {
             pricingDescription: "Probeer een les en kies daarna het lespakket dat het beste bij je past.",
             priceTrial: "PROEFLES",
             priceFree: "Gratis",
-            priceDuration: "30 minuten",
+            priceDuration: "50 minuten",
             priceDiagnosis: "Eerste niveaubepaling",
             priceReserve: "Reserveren",
             pricePack5: "PAKKET 5",
@@ -1124,7 +1124,7 @@ interestButtons.forEach((button) => {
   
             trialEyebrow: "¿NO SABES QUÉ NIVEL TIENES?",
             trialTitle: "Empieza con una clase de prueba",
-            trialDescription: "Una primera sesión gratuita de 30 minutos para conocer tu nivel y definir tus objetivos.",
+            trialDescription: "Una primera sesión gratuita de 50 minutos para conocer tu nivel y definir tus objetivos.",
             trialButton: "Reservar prueba gratuita",
             
             contactEyebrow: "CONTACTO",
@@ -1136,7 +1136,7 @@ interestButtons.forEach((button) => {
             pricingDescription: "Prueba una clase y después elige el bono que mejor se adapte a ti.",
             priceTrial: "PRUEBA",
             priceFree: "Gratis",
-            priceDuration: "30 minutos",
+            priceDuration: "50 minutos",
             priceDiagnosis: "Diagnóstico inicial",
             priceReserve: "Reservar",
             pricePack5: "PACK 5",
