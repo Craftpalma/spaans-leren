@@ -2605,3 +2605,53 @@ header.header {
     from { opacity: 0; transform: scale(0.8); }
     to { opacity: 1; transform: scale(1); }
 }
+/* =========================================
+   BARRA SUPERIOR DE CONTACTO
+========================================= */
+.top-bar {
+    background-color: #176b87; /* Azul corporativo */
+    color: #ffffff;
+    font-size: 0.85rem;
+    padding: 8px 0;
+}
+
+.top-bar-content {
+    display: flex;
+    justify-content: flex-start; /* Como en la captura, a la izquierda */
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.top-bar-link {
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: opacity 0.2s ease;
+}
+
+.top-bar-link:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+.top-bar-link svg {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
+/* En móvil: centrado y un poco más compacto */
+@media (max-width: 600px) {
+    .top-bar {
+        font-size: 0.78rem;
+        padding: 6px 0;
+    }
+    .top-bar-content {
+        justify-content: center;
+        gap: 15px;
+    }
+}
