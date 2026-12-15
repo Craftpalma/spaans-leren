@@ -161,7 +161,7 @@ function getBotResponse(question) {
         text.includes("coste")
     ) {
 
-        return "La clase de diagnóstico de 30 minutos es gratuita. También tenemos un pack de 5 clases por 110 € y un pack de 10 clases por 200 €.";
+        return "La clase de diagnóstico de 50 minutos es gratuita. También tenemos un pack de 5 clases por 110 € y un pack de 10 clases por 200 €.";
 
     }
 
@@ -172,7 +172,7 @@ function getBotResponse(question) {
         text.includes("gratis")
     ) {
 
-        return "La clase de diagnóstico es gratuita y dura 30 minutos. Sirve para conocer tu nivel y establecer tus objetivos.";
+        return "La clase de diagnóstico es gratuita y dura 50 minutos. Sirve para conocer tu nivel y establecer tus objetivos.";
 
     }
 
