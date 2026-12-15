@@ -2705,7 +2705,7 @@ body {
     background-color: var(--bg-crema, #FAF6EE) !important;
 }
 
-/* Header, secciones y contenedores con fondo blanco */
+/* Header, secciones y tarjetas en crema (SIN .footer ni modales) */
 .header,
 .hero,
 .about-teacher,
@@ -2713,13 +2713,11 @@ body {
 .trial-section,
 .pricing-section,
 .contact-section,
-.footer,
 .calendar-card,
 .course-card,
 .price-card,
 .trial-box,
 .contact-form,
-.modal-content,
 .chatbot-window,
 .chatbot-messages,
 .chatbot-input input,
@@ -2731,8 +2729,17 @@ select {
     background-color: var(--bg-crema, #FAF6EE) !important;
 }
 
-/* Quitar sombras blancas o fondos semitransparentes si los hubiera */
-.hero,
-.trial-box {
-    background-image: none !important;
+/* =========================================
+   MODALES EN BLANCO ORIGINAL
+========================================= */
+.modal-content,
+.promo-modal-content {
+    background-color: #ffffff !important;
+}
+
+/* =========================================
+   FOOTER / FIRMA EN NEGRO ORIGINAL
+========================================= */
+.footer {
+    background-color: #111111 !important; /* Negro original; si tu negro era otro, cámbialo aquí */
 }
