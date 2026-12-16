@@ -2693,7 +2693,7 @@ header.header {
     box-shadow: none;
 }
 /* =========================================
-   FONDO CREMA GENERAL
+   FONDO CREMA GENERAL (CORREGIDO)
 ========================================= */
 html,
 body {
@@ -2705,7 +2705,7 @@ body {
     background-color: var(--bg-crema, #FAF6EE) !important;
 }
 
-/* Header, secciones y tarjetas en crema (SIN .footer ni modales) */
+/* Secciones generales en crema */
 .header,
 .hero,
 .about-teacher,
@@ -2713,20 +2713,42 @@ body {
 .trial-section,
 .pricing-section,
 .contact-section,
-.calendar-card,
-.course-card,
-.price-card,
-.trial-box,
 .contact-form,
 .chatbot-window,
 .chatbot-messages,
-.chatbot-input input,
-.course-button,
-.price-card .button,
-input,
-textarea,
-select {
+.chatbot-input input {
     background-color: var(--bg-crema, #FAF6EE) !important;
+}
+
+/* Hero sin degradado (fondo crema liso) */
+.hero {
+    background-image: none !important;
+}
+
+/* =========================================
+   CAJA DE PRUEBA GRATUITA → AZUL ORIGINAL
+========================================= */
+.trial-box {
+    background: linear-gradient(120deg, var(--primary), var(--primary-dark)) !important;
+}
+
+/* =========================================
+   TARJETAS DE PRECIOS → BLANCO ORIGINAL
+========================================= */
+.price-card {
+    background-color: var(--white, #ffffff) !important;
+}
+
+/* Botón PACK 5 (110 €) → outline original */
+.price-card .button-outline {
+    background-color: transparent !important;
+    color: var(--primary) !important;
+}
+
+/* Botón PACK 10 (200 €) → azul con letra blanca original */
+.price-card .button-primary {
+    background-color: var(--primary) !important;
+    color: var(--white) !important;
 }
 
 /* =========================================
@@ -2738,8 +2760,8 @@ select {
 }
 
 /* =========================================
-   FOOTER / FIRMA EN NEGRO ORIGINAL
+   FOOTER COLOR ORIGINAL (AZUL PIZARRA)
 ========================================= */
 .footer {
-    background-color:  #2c3e50 !important; /* Azul pizarra original */
+    background-color: #2c3e50 !important;
 }
