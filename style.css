@@ -3,13 +3,14 @@
 ========================================= */
 
 :root {
-    --bg-crema: #FDF1E5;
+    --bg-crema: #FDF3E5;
     --primary: #176b87;
     --primary-dark: #0f5067;
     --secondary: #e7b65c;
     --dark: #17252d;
     --text: #44545c;
-    --light: #f5f8f9;
+   /* --light: #f5f8f9;*/
+    --light: #FBE7D5;
     --white: #ffffff;
     --border: #e1e8eb;
 
@@ -2697,12 +2698,12 @@ header.header {
 ========================================= */
 html,
 body {
-    background-color: var(--bg-crema, #FDF1E5) !important;
+    background-color: var(--bg-crema, #FDF3E5) !important;
 }
 
 /* Cabecera fija */
 .sticky-header-wrapper {
-    background-color: var(--bg-crema, #FDF1E5) !important;
+    background-color: var(--bg-crema, #FDF3E5) !important;
 }
 
 /* Secciones generales en crema */
@@ -2717,7 +2718,7 @@ body {
 .chatbot-window,
 .chatbot-messages,
 .chatbot-input input {
-    background-color: var(--bg-crema, #FDF1E5) !important;
+    background-color: var(--bg-crema, #FDF3E5) !important;
 }
 
 /* Hero sin degradado (fondo crema liso) */
