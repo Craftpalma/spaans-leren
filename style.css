@@ -2694,36 +2694,64 @@ header.header {
     box-shadow: none;
 }
 /* =========================================
-   FONDO CREMA GENERAL (CORREGIDO)
+   FONDO AMANECER CON DEGRADADO
 ========================================= */
-html,
+html {
+    background-color: var(--bg-crema, #FDF3E5); /* respaldo */
+}
+
 body {
-    background-color: var(--bg-crema, #FDF3E5) !important;
+    background: linear-gradient(
+        180deg,
+        #FFF9F0 0%,
+        #FDEFE0 45%,
+        #FBE3CE 100%
+    ) fixed !important;
+    background-color: transparent !important;
+    min-height: 100vh;
 }
 
-/* Cabecera fija */
+/* Cabecera fija semitransparente (se ve el amanecer detrás) */
 .sticky-header-wrapper {
-    background-color: var(--bg-crema, #FDF3E5) !important;
+    background-color: rgba(255, 249, 240, 0.88) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
 
-/* Secciones generales en crema */
-.header,
+.header {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* Secciones transparentes para que se vea el degradado */
 .hero,
 .about-teacher,
 .courses-section,
 .trial-section,
 .pricing-section,
 .contact-section,
-.contact-form,
+.contact-form {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+/* Chatbot: fondo crema para que siga legible */
 .chatbot-window,
 .chatbot-messages,
+.chatbot-input,
 .chatbot-input input {
     background-color: var(--bg-crema, #FDF3E5) !important;
 }
 
-/* Hero sin degradado (fondo crema liso) */
-.hero {
-    background-image: none !important;
+/* Subpáginas con el mismo degradado */
+body.subpage {
+    background: linear-gradient(
+        180deg,
+        #FFF9F0 0%,
+        #FDEFE0 45%,
+        #FBE3CE 100%
+    ) fixed !important;
 }
 
 /* =========================================
