@@ -1,11 +1,8 @@
 /* =========================================
-   EFECTO NIEVE NAVIDEÑA
+   EFECTO NIEVE NAVIDEÑA (visible en fondo claro)
 ========================================= */
 (function () {
-    // Respeta "reducir movimiento" del sistema (accesibilidad)
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    // Desactivar con ?nosnow=1 en la URL (útil para pruebas)
     if (new URLSearchParams(location.search).has('nosnow')) return;
 
     const canvas = document.createElement('canvas');
@@ -19,7 +16,7 @@
     const ctx = canvas.getContext('2d');
     let W, H;
     const flakes = [];
-    const COUNT = Math.min(120, Math.floor(window.innerWidth / 10));
+    const COUNT = Math.min(110, Math.floor(window.innerWidth / 11));
 
     function resize() {
         W = canvas.width = window.innerWidth;
@@ -32,11 +29,11 @@
         return {
             x: Math.random() * W,
             y: initial ? Math.random() * H : -10,
-            r: Math.random() * 2.5 + 0.8,
-            speedY: Math.random() * 1 + 0.4,
-            speedX: Math.random() * 0.8 - 0.4,
+            r: Math.random() * 2.4 + 1.1,
+            speedY: Math.random() * 0.9 + 0.4,
+            speedX: Math.random() * 0.7 - 0.35,
             drift: Math.random() * Math.PI * 2,
-            opacity: Math.random() * 0.5 + 0.4
+            opacity: Math.random() * 0.35 + 0.55
         };
     }
 
@@ -44,17 +41,26 @@
 
     function draw() {
         ctx.clearRect(0, 0, W, H);
-        ctx.fillStyle = 'rgba(230, 240, 255, 0.95)'; // ligeramente azulado para verse sobre blanco
 
         for (const f of flakes) {
+            // 1) Contorno azul grisáceo suave para que se vea sobre crema/amanecer
+            ctx.globalAlpha = f.opacity * 0.55;
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r + 0.9, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(23, 107, 135, 0.45)'; // azul marca
+            ctx.fill();
+
+            // 2) Copo blanco encima
             ctx.globalAlpha = f.opacity;
             ctx.beginPath();
             ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fillStyle = '#ffffff';
             ctx.fill();
 
+            // Movimiento
             f.y += f.speedY;
             f.drift += 0.01;
-            f.x += f.speedX + Math.sin(f.drift) * 0.4;
+            f.x += f.speedX + Math.sin(f.drift) * 0.35;
 
             if (f.y > H + 10 || f.x < -20 || f.x > W + 20) {
                 Object.assign(f, makeFlake(false));
